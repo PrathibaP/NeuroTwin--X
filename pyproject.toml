@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurotwinx"
+version = "0.1.0"
+description = "Modular ML pipeline for cognitive digital twins and explainable dementia forecasting."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "NeuroTwinX Team" }]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.111", "uvicorn>=0.30", "pydantic>=2.7"]
+ml = ["numpy>=1.26", "pandas>=2.2", "scikit-learn>=1.5"]
+dev = ["pytest>=8.2", "ruff>=0.5"]
+
+[project.scripts]
+neurotwinx = "neurotwinx.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      NEUROTWINX_ENV: local
+      NEUROTWINX_CONFIG: configs/pipeline.yaml
+    volumes:
+      - ./artifacts:/app/artifacts
+

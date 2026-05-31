@@ -1,0 +1,14 @@
+
+[api]
+fastapi>=0.111
+uvicorn>=0.30
+pydantic>=2.7
+
+[dev]
+pytest>=8.2
+ruff>=0.5
+
+[ml]
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5

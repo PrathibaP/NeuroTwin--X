@@ -1,0 +1,35 @@
+project:
+  name: NeuroTwinX
+  environment: local
+
+data_fabric:
+  cohorts:
+    - SANSCOG
+    - TLSA
+    - FEDERATED_SITE_A
+  modalities:
+    - mri
+    - pet
+    - cognition
+    - speech
+    - retina
+    - gait
+    - sleep
+    - biomarkers
+    - wearables
+    - lifestyle
+    - autonomic
+
+harmonization:
+  missing_value_strategy: median
+  temporal_granularity_days: 90
+  embedding_dimension: 16
+
+governance:
+  min_quality_score: 0.65
+  require_consent: true
+  allowed_uses:
+    - research
+    - care_support
+    - population_forecasting
+
